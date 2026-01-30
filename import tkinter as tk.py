@@ -4,44 +4,7 @@ from tkinter import font
 class Calculator:
     def __init__(self, root):
         self.root = root
-        self.root.title("Калькулятор")
-        self.root.geometry("400x600")
-        self.root.configure(bg='#2E2E2E')
-        
-        # Текущее выражение
-        self.expression = ""
-        
-        # Создание виджетов
-        self.create_widgets()
-    
-    def create_widgets(self):
-        # Стиль шрифтов
-        display_font = font.Font(family='Arial', size=24, weight='bold')
-        button_font = font.Font(family='Arial', size=18, weight='bold')
-        
-        # Поле для отображения
-        self.display_var = tk.StringVar()
-        display = tk.Entry(
-            self.root, 
-            textvariable=self.display_var, 
-            font=display_font, 
-            justify='right',
-            bd=10,
-            relief=tk.FLAT,
-            bg='#1E1E1E',
-            fg='white',
-            insertbackground='white'
-        )
-        display.grid(row=0, column=0, columnspan=4, padx=10, pady=20, sticky='nsew')
-        
-        # Кнопки калькулятора
-        buttons = [
-            ('C', 1, 0, '#FF6B6B'), ('⌫', 1, 1, '#FFA726'), ('%', 1, 2, '#4ECDC4'), ('/', 1, 3, '#4ECDC4'),
-            ('7', 2, 0, '#424242'), ('8', 2, 1, '#424242'), ('9', 2, 2, '#424242'), ('×', 2, 3, '#4ECDC4'),
-            ('4', 3, 0, '#424242'), ('5', 3, 1, '#424242'), ('6', 3, 2, '#424242'), ('-', 3, 3, '#4ECDC4'),
-            ('1', 4, 0, '#424242'), ('2', 4, 1, '#424242'), ('3', 4, 2, '#424242'), ('+', 4, 3, '#4ECDC4'),
-            ('0', 5, 0, '#424242'), ('.', 5, 1, '#424242'), ('=', 5, 2, '#66BB6A', 2)
-        ]
+      
         
         # Настройка сетки
         for i in range(6):
